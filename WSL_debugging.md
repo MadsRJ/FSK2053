@@ -2,7 +2,7 @@
 
 ### Download the Windows Subsystem for Linux (WSL)
 
-[https://uit.instructure.com/courses/40818/modules/items/1272441](https://uit.instructure.com/courses/40818/modules/items/1272441)
+https://apps.microsoft.com/detail/9pdxgncfsczv?hl=da-DK&gl=NO
 
 ### Open PowerShell in administrator mode by right-clicking and selecting "Run as administrator", enter the wsl --install command, then restart your machine.
 
